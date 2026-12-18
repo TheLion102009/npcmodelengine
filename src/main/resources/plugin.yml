@@ -1,0 +1,20 @@
+name: NPCModelEngine
+version: '${version}'
+main: de.npcmodelengine.NPCModelEnginePlugin
+api-version: '26.1'
+depend:
+  - ModelEngine
+author: Manus AI
+description: Persistent ModelEngine 4 NPCs for Paper with Velocity-compatible server switching.
+commands:
+  npc:
+    description: Verwaltet ModelEngine-NPCs.
+    usage: /npc help
+    aliases: [npcs]
+permissions:
+  npcmodelengine.admin:
+    description: Erlaubt die vollständige Verwaltung von NPCs.
+    default: op
+  npcmodelengine.list:
+    description: Erlaubt das Auflisten von NPCs.
+    default: op

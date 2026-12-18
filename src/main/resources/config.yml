@@ -1,0 +1,19 @@
+# NPCModelEngine configuration
+# The command /npc random <id> 0 disables random animations for one NPC.
+
+animations:
+  # Delay before a non-looping manually played animation returns to the idle animation.
+  one-shot-return-delay-ticks: 40
+  # Duration to keep a random animation active before idle resumes.
+  random-animation-duration-ticks: 40
+  fade-in-seconds: 0.15
+  fade-out-seconds: 0.15
+  speed: 1.0
+
+proxy:
+  # Uses Paper's BungeeCord-compatible plugin message channel.
+  # In velocity.toml, set bungee-plugin-message-channel = true.
+  server-switching-enabled: true
+
+messages:
+  prefix: '<gold>[NPC]</gold> <gray>'

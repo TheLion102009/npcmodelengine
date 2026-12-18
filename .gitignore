@@ -1,0 +1,7 @@
+.gradle/
+build/
+out/
+.idea/workspace.xml
+.idea/shelf/
+.idea/claudeCodeTabState.xml
+*.iml
